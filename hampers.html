@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom Basket | Birthday & Anniversary Hampers</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffccd5;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #d6336c;
+}
+/* ✅ Navigation aligned to right corner */
+    nav {
+      position: absolute;
+      top: 25px;
+      right: 40px;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffd1dc;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 30px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease;
+      padding-bottom: 15px;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+    }
+
+    .card h3 {
+      margin: 15px 0 5px;
+      color: #4a2c2a;
+    }
+
+    .card p {
+      color: #666;
+      margin: 0 0 10px;
+    }
+
+    .price {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #e91e63;
+    }
+
+    button {
+      background-color: #ff7f9c;
+      border: none;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #ff4f73;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #ffcad4;
+      color: #4a2c2a;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Bloom Basket🌸</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop-by-occasions.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="cart.html" class="cart-link">
+          🛒 Cart (<span id="cartCount">0</span>)
+        </a>
+      </li>
+  </ul>
+</nav>
+  </header>
+
+
+  <!-- Birthday Hampers Section -->
+  <h2>Birthday Hampers</h2>
+  <div class="container">
+    <div class="card">
+      <img src="images/bday1.jpg" alt="Pink Blossom Birthday Hamper">
+      <h3>Pink Blossom Birthday Hamper</h3>
+      <p>Roses, chocolates & scented candle combo</p>
+      <p class="price">₹1,299</p>
+      <button onclick="addToCart('Pink Blossom Birthday Hamper', 1299, 'bday1.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="images/bday2.jpg" alt="Sunshine Birthday Box">
+      <h3>Sunshine Birthday Box</h3>
+      <p>Yellow roses, teddy & greeting card</p>
+      <p class="price">₹1,099</p>
+      <button onclick="addToCart('Sunshine Birthday Box', 1099, 'bday2.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="images/bday3.jpg" alt="Deluxe Celebration Basket">
+      <h3>Deluxe Celebration Basket</h3>
+      <p>Mixed carnations, cupcakes & message note</p>
+      <p class="price">₹1,499</p>
+      <button onclick="addToCart('Deluxe Celebration Basket', 1499, 'bday3.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="images/bday4.jpg" alt="Lavender Joy Hamper">
+      <h3>Lavender Joy Hamper</h3>
+      <p>Lavender blooms, cookies & cute teddy combo</p>
+      <p class="price">₹1,399</p>
+      <button onclick="addToCart('Lavender Joy Hamper', 1399, 'bday4.jpg')">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Anniversary Hampers Section -->
+  <h2>Anniversary Hampers</h2>
+  <div class="container">
+    <div class="card">
+      <img src="images/anni1.jpg" alt="Forever Love Hamper">
+      <h3>Forever Love Hamper</h3>
+      <p>Red roses, chocolates & love note</p>
+      <p class="price">₹1,599</p>
+       <button onclick="addToCart('Forever Love Hamper', 1599, 'anni1.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="images/anni2.jpg" alt="Elegant Romance Gift Box">
+      <h3>Elegant Romance Gift Box</h3>
+      <p>White lilies, diffuser & anniversary card</p>
+      <p class="price">₹1,899</p>
+     <button onclick="addToCart('Elegant Romance Gift Box', 1899, 'anni2.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="images/anni3.jpg" alt="Luxury Couple Hamper">
+      <h3>Luxury Couple Hamper</h3>
+      <p>Roses, wine glasses & chocolate assortment</p>
+      <p class="price">₹2,299</p>
+      <button onclick="addToCart('Luxury Couple Hamper', 2299, 'anni3.jpg')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="images/anni4.jpg" alt="Timeless Love Hamper">
+      <h3>Timeless Love Hamper</h3>
+      <p>Orchids, heart candle & personalized photo frame</p>
+      <p class="price">₹1,999</p>
+     <button onclick="addToCart('Timeless Love Hamper', 1999, 'anni4.jpg')">Add to Cart</button>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Bloom Basket | Designed with love.
+  </footer>
+<script>
+function addToCart(name, price, image) {
+  let cart = JSON.parse(localStorage.getItem('cart')) || [];
+  cart.push({ name, price, image });
+  localStorage.setItem('cart', JSON.stringify(cart));
+  alert(name + " added to your cart 🌸");
+  updateCartCount();
+}
+
+function updateCartCount() {
+  let cart = JSON.parse(localStorage.getItem('cart')) || [];
+  document.getElementById('cartCount').textContent = cart.length;
+}
+
+updateCartCount();
+</script>
+
+</body>
+</html>

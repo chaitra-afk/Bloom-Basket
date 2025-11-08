@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom Basket - Flower Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Bloom Basket🌸</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop-by-occasions.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="cart.html" class="cart-link">
+          🛒 Cart (<span id="cartCount">0</span>)
+        </a>
+      </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Fresh Flowers Delivered to Your Doorstep</h1>
+    <p>Brighten someone’s day with our handpicked blossoms.</p>
+    <a href="shop-by-occasions.html" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="products">
+    <h2>Our Best Sellers</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="rose2.jpg" alt="Red Roses">
+        <h3>Rose Bouquet</h3>
+        <p>Red Roses <br>Rs.999</p>
+        <button onclick="addToCart('Birthday Blossoms', 999, 'rose2.jpg')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="Tulip4.jpg" alt="Tulips">
+        <h3>Tulip Bouquet</h3>
+        <p>Pink Tulips <br>Rs.1999</p>
+        <button onclick="addToCart('Birthday Blossoms', 1999, 'Tulip4.jpg')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="sunflower.jpg" alt="Sunflowers">
+        <h3>Sunflower Bouquet</h3>
+        <p>Rs.1199</p>
+        <button onclick="addToCart('Birthday Blossoms', 1199, 'sunflower.jpg')">Add to Cart</button>
+      </div>
+    </div>
+
+<div style="text-align:center; margin-top:40px;" class="center-btn">
+  <button onclick="window.location.href='hampers.html'" class="special-btn">Special Hampers</button>
+</div>
+</section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+<p> Instagram:
+  <a href="https://www.instagram.com/_.bloombasket" target="_blank">@_.bloombasket</a>
+</p>
+    <p>Email: support@bloombasket.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Bloom Basket | All Rights Reserved.</p>
+  </footer>
+<script>
+function addToCart(name, price, image) {
+  let cart = JSON.parse(localStorage.getItem('cart')) || [];
+  cart.push({ name, price, image });
+  localStorage.setItem('cart', JSON.stringify(cart));
+  alert(name + " added to your cart 🌸");
+  updateCartCount();
+}
+
+function updateCartCount() {
+  let cart = JSON.parse(localStorage.getItem('cart')) || [];
+  document.getElementById('cartCount').textContent = cart.length;
+}
+
+updateCartCount();
+</script>
+
+</body>
+</html>
